@@ -12,9 +12,9 @@ La conférence principale sera animée par Susanne Tarkowski Tempelhof, fondatri
 
 Enfin, une table ronde et un débat avec le public aura lieu sur le sujet des utopies comme horizon pour le nouveau monde. Les participants discuteront de la façon dont les projets ubuesques et les micronations peuvent favoriser l'émergence d'un nouveau monde, ainsi que de l'importance de la technologie et des nouveaux usages dans ce mouvement.
 
-Les invités pour la table ronde sont : Jules Foa (DAO), Susanne Tarkowski Tempelhof (Bitnation), Franco Revelli (République libre du Frioul), Nicolas Bermond (île Bermond), Guillaume CISCO (Liberland) et Véronique Rondeau-Abouly (avocate spécialiste Blockchain).
+Les invités pour la table ronde sont : Jules Foa (DAO), Susanne Tarkowski Tempelhof (Bitnation), Franco Revelli (République libre du Frioul), Nicolas Bermond (île Bermond), Karim Boussalem (Chez FunFunk), Guillaume CISCO (Liberland) et Véronique Rondeau-Abouly (avocate spécialiste Blockchain). L'animation et modération sera opérée par Hayat Outahar
 
-Ce festival est une opportunité unique pour les micronations et le web3 de se connecter et de trouver de nouvelles opportunités pour élaborer des projets innovants pour la gouvernance et la souveraineté. Nous sommes impatients de voir ce que l'avenir nous réserve pour cette collaboration unique.
+Ce festival est une opportunité unique pour les micronations et le web3 de se connecter et de trouver de nouvelles perspectives pour élaborer des projets innovants pour la gouvernance et la souveraineté. Nous sommes impatients de voir ce que l'avenir nous réserve pour cette collaboration unique.
 
 ## Contacts presse :
 Nicolas Bermond 
