@@ -1,8 +1,7 @@
+## Pour diffusion immédiate
 Le 15 juin à la Fabulerie 10 Bd Garibaldi, 13001 Marseille de 17h à 22h
 
-1 projection, 1 conférence et 2 tables rondes par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation 
-
-## Pour diffusion immédiate
+1 projection, 1 conférence et 2 tables rondes, animées par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation.
 
 Marseille, France - Un nouveau festival visant à créer une collaboration entre les micronations et le web3 pour élaborer de nouveaux projets de gouvernance et de souveraineté. La Fabulerie est une fabrique numérique et tiers-lieu culturel basé à Marseille, qui a pour objectif de stimuler l'imaginaire et la créativité en régime numérique depuis 2010.
 
