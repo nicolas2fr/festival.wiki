@@ -1,10 +1,10 @@
-# Communiqué de presse festival des micronations et gouvernance 2.0 
-Tout ce qu’on ne peut pas faire dans le réel, on le fera dans le virtuel. Et le virtuel finira par être réel
-Pont entre les micronations et le web3 afin de tester des nouvelles architectures d’organisation 
+Le 15 juin à la Fabulerie 10 Bd Garibaldi, 13001 Marseille de 17h à 22h
+
+1 projection, 1 conférence et 2 tables rondes par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation 
 
 ## Pour diffusion immédiate
 
-Marseille, France - Un festival innovant, visant à créer une collaboration entre les micronations et le web3 pour élaborer de nouveaux projets de gouvernance et de souveraineté, se tiendra à La Fabulerie le 15 juin 2023, de 17h à 22h. La Fabulerie est une fabrique numérique et tiers-lieu culturel basé à Marseille, qui a pour objectif de stimuler l'imaginaire et la créativité en régime numérique depuis 2010.
+Marseille, France - Un nouveau festival visant à créer une collaboration entre les micronations et le web3 pour élaborer de nouveaux projets de gouvernance et de souveraineté. La Fabulerie est une fabrique numérique et tiers-lieu culturel basé à Marseille, qui a pour objectif de stimuler l'imaginaire et la créativité en régime numérique depuis 2010.
 
 Le festival commencera avec un discours d'ouverture de Nicolas Bermond, gérant des îles Bermond, qui présentera sa vision des initiatives créatives, indépendantes et libres, ainsi que l'importance de la communauté, la quête de sens et l'action en amont du projet économique pour les néo-entrepreneurs. Ensuite, le documentaire sur la République libre du Frioul sera projeté, suivi d'un échange avec le public. Le documentaire raconte l'histoire de la création de cette micronation, qui est devenue une utopie du jeu et un concept totalitairement libertaire.
 
@@ -22,11 +22,6 @@ Nicolas Bermond
 +33 6 72 31 55 38
 
 
-
-Was this response better or worse?
-Better
-Worse
-Same
 
 
 
