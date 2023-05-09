@@ -16,9 +16,9 @@ Au programme :
 
 * **Deux tables rondes** animées par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation : Jules Foa (DAO), Karim Boussalem (Chez FunFunk), Guillaume CISCO (Liberland) et Véronique Rondeau-Abouly (avocate spécialiste Blockchain). L'animation et modération sera opérée par Hayat Outahar
 
-* **Un débat avec le public** aura lieu sur le sujet de la décentralisation comme horizon pour le nouveau monde. Les participants discuteront de la façon dont les projets ubuesques et les micronations peuvent favoriser l'émergence d'un nouveau monde, ainsi que de l'importance de la technologie et des nouveaux usages dans ce mouvement.
+* **Un débat avec le public** tout au long de l'événement sur le sujet de la décentralisation comme horizon pour le nouveau monde. Les participants discuteront de la façon dont les projets ubuesques et les micronations peuvent favoriser l'émergence d'un nouveau monde, ainsi que de l'importance de la technologie et des nouveaux usages dans ce mouvement.
 
-Le lieu d'accueil La Fabulerie est une fabrique numérique et tiers-lieu culturel basé à Marseille, qui a pour objectif de stimuler l'imaginaire et la créativité en régime numérique depuis 2010.
+Le lieu d'accueil la Fabulerie est une fabrique numérique et tiers-lieu culturel basé à Marseille, qui a pour objectif de stimuler l'imaginaire et la créativité en régime numérique depuis 2010.
 
 Ce festival est une opportunité unique pour les micronations et le web3 de se connecter et de trouver de nouvelles perspectives pour élaborer des projets innovants pour la gouvernance et la souveraineté. Nous sommes impatients de voir ce que l'avenir nous réserve pour cette collaboration unique.
 
