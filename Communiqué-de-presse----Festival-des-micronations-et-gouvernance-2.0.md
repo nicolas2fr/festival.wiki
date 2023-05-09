@@ -14,7 +14,7 @@ Au programme :
 
 * **Une conférence animée** par Susanne Tarkowski Tempelhof, fondatrice de Bitnation et membre de l'équipe qui a mis en place l'e-estonie. Elle décrypte et présente des outils pour la gouvernance d'une nation et de son expérience concrète dans la mise en place d'une e-residence.
 
-* **Deux tables rondes** animées par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation : Jules Foa (DAO), Karim Boussalem (Chez FunFunk), Guillaume CISCO (Liberland) et Véronique Rondeau-Abouly (avocate spécialiste Blockchain). L'animation et modération sera opérée par Hayat Outahar
+* **Deux tables rondes** animées par des experts des micronations et du web3 afin de tester des nouvelles architectures d’organisation : Jules Foa (DAO), Karim Boussalem (Chez FunFunk), Guillaume CISCO (Liberland) et Véronique Rondeau-Abouly (avocate spécialiste Blockchain). L'animation et modération est opérée par Hayat Outahar.
 
 * **Un débat avec le public** tout au long de l'événement sur le sujet de la décentralisation comme horizon pour le nouveau monde. Il s'agit d'évoquer la façon dont les projets ubuesques et les micronations favorisent l'émergence d'un nouveau monde, ainsi que de l'importance de la technologie et des nouveaux usages dans ce mouvement.
 
